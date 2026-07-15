@@ -1,0 +1,21 @@
+# YOLOv8 Dataset Configuration for Helmet Detection
+
+# Dataset paths (relative to this file)
+path: .  # Dataset root directory
+train: data/train/images  # Train images
+val: data/valid/images    # Validation images
+test: data/test/images    # Test images (optional)
+
+# Number of classes
+nc: 3
+
+# Class names
+names:
+  0: helmet
+  1: head
+  2: person
+
+# Class descriptions:
+# 0: helmet - Person wearing safety helmet
+# 1: head - Person's head without helmet (safety violation)
+# 2: person - Person's body/full person

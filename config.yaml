@@ -1,0 +1,53 @@
+# YOLOv8 Helmet Detection Configuration
+
+model:
+  # Model size: n (nano), s (small), m (medium), l (large), x (extra large)
+  # Smaller models are faster, larger models are more accurate
+  size: 'n'
+
+training:
+  # Number of training epochs
+  epochs: 50
+  
+  # Batch size (adjust based on GPU memory)
+  # Reduce if you get out of memory errors
+  batch_size: 4
+  
+  # Input image size (must be multiple of 32)
+  img_size: 416
+  
+  # Device: 0 for GPU, 'cpu' for CPU
+  # Use '0,1' for multiple GPUs
+  device: 'cpu'
+  
+  # Learning rate
+  lr0: 0.01
+  
+  # Final learning rate
+  lrf: 0.01
+  
+  # Optimizer: SGD, Adam, AdamW
+  optimizer: 'SGD'
+  
+  # Data augmentation
+  augment: true
+  
+detection:
+  # Confidence threshold for predictions
+  conf_threshold: 0.5
+  
+  # IoU threshold for NMS
+  iou_threshold: 0.45
+  
+  # Maximum number of detections per image
+  max_det: 300
+
+dataset:
+  # Number of classes
+  nc: 3
+  
+  # Class names
+  names:
+    0: 'helmet'
+    1: 'head'
+    2: 'person'

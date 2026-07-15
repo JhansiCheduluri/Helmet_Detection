@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# YOLO outputs
+runs/
+
+# Datasets
+datasets/
+data/
+
+# Model weights
+*.pt
+*.onnx
+*.engine
+
+# Videos
+*.mp4
+*.avi
+*.mov
+
+# Images (optional)
+# *.jpg
+# *.png
+
+# Archives
+*.zip
+*.rar
+*.7z
+
+# IDE
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
